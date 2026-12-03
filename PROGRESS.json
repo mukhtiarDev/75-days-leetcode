@@ -1,14 +1,15 @@
 {
   "published_files": [
+    "easy/arrays/problem_010_plus-one.py",
     "easy/arrays/problem_001_two-sum.py",
-    "easy/arrays/problem_004_maximum-subarray.py",
-    "easy/arrays/problem_009_single-number.py",
-    "easy/arrays/problem_005_majority-element.py",
-    "easy/arrays/problem_002_best-time-to-buy-and-sell-stock.py",
-    "easy/arrays/problem_006_missing-number.py",
-    "easy/arrays/problem_007_move-zeroes.py",
     "easy/arrays/problem_003_contains-duplicate.py",
-    "easy/arrays/problem_008_remove-duplicates-from-sorted-array.py"
+    "easy/arrays/problem_009_single-number.py",
+    "easy/arrays/problem_007_move-zeroes.py",
+    "easy/arrays/problem_004_maximum-subarray.py",
+    "easy/arrays/problem_008_remove-duplicates-from-sorted-array.py",
+    "easy/arrays/problem_006_missing-number.py",
+    "easy/arrays/problem_002_best-time-to-buy-and-sell-stock.py",
+    "easy/arrays/problem_005_majority-element.py"
   ],
-  "last_published_date": "2026-11-30T05:00:16.569749+00:00"
+  "last_published_date": "2026-12-03T22:45:21.835203+00:00"
 }
